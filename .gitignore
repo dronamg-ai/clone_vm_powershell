@@ -1,0 +1,32 @@
+# Windows Thumbnail Cache & OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Log files and Temp files
+*.log
+*.tmp
+*.temp
+
+# Local/Private configuration containing secrets (e.g. passwords)
+*private*.ps1
+config.private.ps1
+.env
+secret*.json
+credentials.json
